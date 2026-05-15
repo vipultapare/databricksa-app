@@ -1,0 +1,11 @@
+# data-bricks-app-deployment-2/databricks.yml
+bundle:
+  name: my-secure-portal
+
+resources:
+  apps:
+    my_app_name:
+      name: "vipul-portal-app"
+      # The source code path is the current directory
+      source_code_path: .
+      description: "Secure React/NestJS App with Unified SSO"

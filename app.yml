@@ -1,0 +1,13 @@
+# app.yaml at the root
+spec:
+  command: ["node", "backend/dist/main.js"]
+  authorization:
+    user_auth:
+      scopes:
+        - "all-apis"
+        - "sql"          # REQUIRED for OBO to talk to the database
+        - "databricks_sdk" # Optional: if using the SDK for other tasks
+  routing:
+    - path: /
+      service: main-backend
+      port: 3000
